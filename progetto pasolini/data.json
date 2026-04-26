@@ -1,0 +1,100 @@
+{
+    "itinerari":[
+        {
+        "nome": "La Roma ribelle di Pasolini",
+        "descrizione":"Passeggiata culturale di una giornata intera nella roma di Pier Paolo Pasolini",
+        "personaggio": {
+            "nome":"Pier Paolo Pasolini",
+            "anni":"1922-1975",
+            "professione":"Poeta, scrittore, regista e sceneggiatore"}
+        },
+        {
+        "id": "bach_pasolini",
+        "nome": "La Roma ribelle di Pasolini",
+        "categoria":"Musica Barocca tedesca",
+        "personaggio": {
+            "nome":"Johann Sebastian Bach",
+            "anni":"1685-1750",
+            "professione":"Compositore e musicista"
+        },
+        "durata_totale_ore": 7,
+        "distanza_totale_km": 3.3,
+        "tappe": [
+            {
+                "numero": 1,
+                "nome":"Colosseo",
+                "coordinate":[41.89021, 12.49223],
+                "orario_consigliato": "8:00",
+                "momento_giornata": "mattina",
+                "immagine": "colosseo.jpg",
+                "illustrazione":"Il Colosseo rappresenta la Roma eterna, simbolo della grandezza storica e imperiale. Nel film Le Streghe diviene sfondo ironico e tragico creando un forte contrasto tra la monumentalità del passato e il grottesco della vita contemporanea: si evidenzia la decadenza dei valori moderni",
+                "audio": "bach.mp3",
+                "descrizione": "Simbolo della Roma eterna e del contrasto con la modernità"},
+            {
+                "numero": 1.1,
+                "nome":"Fori Imperiali",
+                "coordinate":[41.89318, 12.48725],
+                "orario_consigliato": "9:00",
+                "momento_giornata": "mattina",
+                "immagine": "fori.jpg",
+                "citazione": "È qui, tra le rovine dei Fori, che si sente la vera solitudine di Roma, una solitudine che non è vuoto, ma presenza di una storia che non vuole morire",
+                "illustrazione":"Sono un complesso di piazze monumentali costruite tra il I secolo a.C. e il II secolo d.C. Per Pasolini incarnano la Roma antica e monumentale, emerge un forte contrasto: da un lato la grandezza storica e dall’altro la realtà moderna, caotica e degradata",
+                "audio": "bach.mp3",
+                "descrizione": "Centro della vita pubblica dell’antica Roma"},
+            {
+                "numero": 2,
+                "nome":"Rione Monti, Scalinata dei Borgia",
+                "coordinate":[41.89417, 12.49224],
+                "orario_consigliato": "10:00",
+                "momento_giornata": "mattina",
+                "immagine": "borgia.webp",
+                "citazione": "Il popolo è una forza della natura, e Roma, nei suoi rioni più antichi, conserva ancora quel calore umano che la modernità cerca di spegnere",
+                "illustrazione": "E’ uno degli angoli più suggestivi di Rione Monti, simbolo della vita quotidiana del quartiere. Essa rappresenta una Roma popolare e autentica, vicina agli ambienti raccontati nei romanzi di Pasolini, come in “Ragazzi di vita”",
+                "audio": "bach.mp3",
+                "descrizione": "Quartiere autentico legato alla Roma popolare"},
+            {
+                "numero": 2.1,
+                "nome":"Basilica di San Pietro",
+                "coordinate":[41.89379, 12.49314],
+                "orario_consigliato": "11:30",
+                "momento_giornata": "mattina",
+                "immagine": "sanpietro.jpeg",
+                "illustrazione": "Situata nella Città del Vaticano e costruita tra il XVI e il XVII secolo. È il centro della cristianità cattolica e rappresenta il potere, l’istituzione religiosa la dimensione ufficiale e “monumentale” della fede",
+                "audio": "bach.mp3",
+                "descrizione": "Simbolo del potere religioso"},
+            {
+                "numero": 2.2,
+                "nome":"Basilica di Santa Maria Maggiore",
+                "coordinate":[41.89759, 12.4984],
+                "orario_consigliato": "12:30",
+                "momento_giornata": "mattina",
+                "immagine": "santamariamaggiore.jpg",
+                "illustrazione": "E’ una delle quattro basiliche papali di Roma, chiesa dedicata alla Vergine Maria. Fondata nel V secolo d.C., conserva splendidi mosaici paleocristiani, un ricco soffitto decorato in oro e importanti opere d’arte religiosa",
+                "audio": "bach.mp3",
+                "descrizione":"Simbolo della spiritualità popolare"},
+            {
+                "numero": 3,
+                "nome":"Via Nazionale",
+                "coordinate":[41.89969, 12.49165],
+                "orario_consigliato": "14:00",
+                "momento_giornata": "pomeriggio",
+                "immagine": "vianazionale.jpg",
+                "citazione": "Ma io sono un uomo che preferisce camminare, che preferisce perdersi nel traffico per ritrovare il senso della propria solitudine",
+                "illustrazione": "Costruita dopo l’Unità d’Italia nel XIX secolo, è una delle principali arterie del centro di Roma, collega Piazza della Repubblica e Piazza Venezia. Strada protagonista della scena Il fiore di carta, in cui il protagonista cammina immerso nel traffico e nel caos, simbolo di una società che ha perso i valori autentici",
+                "audio": "bach.mp3",
+                "descrizione": "Strada della modernità e del caos urbano"},
+            {
+                "numero": 4,
+                "nome":"Piazza della Repubblica",
+                "coordinate":[41.90276, 12.49589],
+                "orario_consigliato": "15:00",
+                "momento_giornata": "pomeriggio",
+                "immagine": "piazzarepubblica.jpg",
+                "illustrazione": "Nota per la Fontana delle Naiadi al centro, la forma semicircolare (esedra), ispirata alle antiche Terme di Diocleziano, e per gli eleganti edifici porticati.  Luogo in cui si riflette il contrasto tra modernità e tradizione, punto di passaggio tra storia e contemporaneità",
+                "audio": "bach.mp3",
+                "descrizione": "Incontro tra storia e contemporaneità"}
+        ]
+    }
+]}
+
+
